@@ -18,10 +18,12 @@ Otherwise, any important message is assigned a strictly positive `id`, equal to 
 ### Field of kind `type`
 The `type` of a message is an unsigned integer between 0 and 255 encoded on a single byte (8 bits).
 Possible values are:
+
 0. `Error`
-1. `Ping`
-2. `Connect`
-2. `Connect`
-2. `Connect`
-2. `Connect`
-2. `Connect`
+0. `Ping`
+0. `Connect`
+0. `ConnectionNeeded`
+0. `ConnectionRequest`
+0. `Disconnect`
+0. `PacketLoss`
+0. `Text`
