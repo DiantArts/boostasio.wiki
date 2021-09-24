@@ -1,5 +1,3 @@
-# Communication protocol
-
 ## Message structure
 A packet is composed of a Header and a Body.
 
